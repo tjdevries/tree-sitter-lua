@@ -1,5 +1,5 @@
-module github.com/tree-sitter/tree-sitter-lua
+module github.com/tjdevries/tree-sitter-lua
 
 go 1.23
 
-require github.com/tree-sitter/go-tree-sitter v0.23.1
+require github.com/tree-sitter/go-tree-sitter v0.24.0
